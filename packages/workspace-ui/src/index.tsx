@@ -1,3 +1,5 @@
+import type { ReactElement } from "react";
+
 export interface CommerceWorkspaceProps {
   organizationName: string;
   outletName?: string;
@@ -10,7 +12,7 @@ export function CommerceWorkspace({
   outletName = "Toko Utama",
   apiBaseUrl,
   roleLabel = "Pengelola",
-}: CommerceWorkspaceProps) {
+}: CommerceWorkspaceProps): ReactElement {
   return (
     <section data-tampiloka-module="commerce-workspace">
       <h2>
